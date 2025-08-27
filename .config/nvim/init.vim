@@ -17,6 +17,7 @@ set nobackup
 set nowritebackup
 set noswapfile
 set number relativenumber
+set tabstop=4
 syntax on
 let g:airline_powerline_fonts=1
 let g:rainbow_active = 1
