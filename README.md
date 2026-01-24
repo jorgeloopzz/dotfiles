@@ -28,7 +28,7 @@
 
 | Program           | Name                                                                                                                                      |
 | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| OS                 | [Arco Linux](https://github.com/jorgeloopzz/dotfiles/tree/master), [macOS Sonoma](https://github.com/jorgeloopzz/dotfiles/tree/mac)       |
+| OS                 | [Arco Linux](https://github.com/jorgeloopzz/dotfiles/tree/master), [macOS Tahoe](https://github.com/jorgeloopzz/dotfiles/tree/mac)       |
 | WM                 | [Amethyst](https://github.com/ianyh/Amethyst)                                                                                             |
 | Terminal emulator  | [iTerm2](https://iterm2.com/)                                                                                   |
 | Shell              | [Fish](https://fishshell.com/)                                                                                                            |
