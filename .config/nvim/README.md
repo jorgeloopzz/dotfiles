@@ -1,6 +1,6 @@
 ﻿<div align="center">
 	<img src="https://raw.githubusercontent.com/neovim/neovim.github.io/master/logos/neovim-logo-300x87.png">
-	<img src="https://github.com/jorgeloopzz/dotfiles/blob/master/.screenshots/neovim.png?raw=true">
+	<img src="https://codeberg.org/jorgeloopzz/dotfiles/raw/branch/master/.screenshots/neovim.png">
 </div>
 
 [Neovim](https://neovim.io/) is a fork of Vim aiming to improve the codebase for easier API implementation, a better user experience and plugin implementations.

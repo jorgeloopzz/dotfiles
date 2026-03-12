@@ -11,14 +11,13 @@
 
 <!-- BADGES -->
 <div align="center">
-  <img src="https://img.shields.io/github/stars/jorgeloopzz/dotfiles?style=for-the-badge&logo=starship&labelColor=%23232634&color=%23a6d189"> 
   <img src="https://img.shields.io/badge/MacOS-maker?style=for-the-badge&logo=apple&logoColor=%23c6d0f5&labelColor=%23232634&color=%23e5c890"> 
 </div>
 
 &nbsp;
 
 <!-- DESKTOP PREVIEW -->
-<img src="https://raw.githubusercontent.com/jorgeloopzz/dotfiles/mac/.screenshots/desktop.png" />
+<img src="https://codeberg.org/jorgeloopzz/dotfiles/raw/branch/mac/.screenshots/desktop.png" />
 
 &nbsp;
 
@@ -28,7 +27,7 @@
 
 | Program           | Name                                                                                                                                      |
 | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| OS                 | [Arco Linux](https://github.com/jorgeloopzz/dotfiles/tree/master), [macOS Tahoe](https://github.com/jorgeloopzz/dotfiles/tree/mac)       |
+| OS                 | [Arco Linux](https://codeberg.org/jorgeloopzz/dotfiles/src/branch/master), [macOS Tahoe](https://codeberg.org/jorgeloopzz/dotfiles/src/branch/mac)       |
 | WM                 | [Amethyst](https://github.com/ianyh/Amethyst)                                                                                             |
 | Terminal emulator  | [iTerm2](https://iterm2.com/)                                                                                   |
 | Shell              | [Fish](https://fishshell.com/)                                                                                                            |
@@ -54,8 +53,9 @@
 &nbsp;
 
 > [!NOTE]
-> For more information check the [wiki](https://github.com/jorgeloopzz/dotfiles/wiki)
+> For more information check the [wiki](https://codeberg.org/jorgeloopzz/dotfiles/wiki)
 
 <!-- LICENSE BADGE -->
-<p align="center"><img src="https://img.shields.io/github/license/jorgeloopzz/dotfiles?style=flat-square&logo=github&label=License&labelColor=%23181717&color=e78284"/></p>
+<p align="center"><img src="https://img.shields.io/badge/LICENSE-MIT-fb542b?style=flat-square&logo=github
+"/></p>
 
