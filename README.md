@@ -34,7 +34,7 @@
 | Prompt             | [Starship](https://starship.rs/)                                                                                                          |
 | Browser            | [Firefox](https://www.mozilla.org/en-US/firefox/new/)                                                                                     |
 | File manager       | [Finder](<https://en.wikipedia.org/wiki/Finder_(software)>), [Ranger](https://github.com/jorgeloopzz/dotfiles/tree/mac/.config/ranger) |
-| IDE'S              | [VS Code](https://wiki.archlinux.org/title/Visual_Studio_Code), [Neovim](https://wiki.archlinux.org/title/Neovim)                         |
+| IDE'S              | [VS Code](https://vscodium.com/), [Neovim](https://wiki.archlinux.org/title/Neovim)                         |
 | Video/Audio player | [VLC](https://wiki.archlinux.org/title/VLC_media_player)                                                                                  |
 | Torrent client     | [qBittorrent](https://www.qbittorrent.org/)                                                                                               |
 | Launcher           | [Spotlight](<https://en.wikipedia.org/wiki/Spotlight_(Apple)>)                                                                            |
