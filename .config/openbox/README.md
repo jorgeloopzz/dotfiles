@@ -2,5 +2,5 @@
   Openbox 
 </h1>
 
-<img src="https://raw.githubusercontent.com/Jorgedeveloopzz/dotfiles/master/.screenshots/openbox.png" />
+<img src="https://codeberg.org/jorgeloopzz/dotfiles/raw/branch/master/.screenshots/openbox.png" />
 

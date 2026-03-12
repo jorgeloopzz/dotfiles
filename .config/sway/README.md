@@ -2,7 +2,7 @@
   Sway (Wayland)
 </h1>
 
-<img src="https://raw.githubusercontent.com/Jorgedeveloopzz/dotfiles/master/.screenshots/sway.png" />
+<img src="https://codeberg.org/jorgeloopzz/dotfiles/raw/branch/master/.screenshots/sway.png" />
 
 > [!NOTE]
 > * [Wayland](https://wayland.freedesktop.org/)

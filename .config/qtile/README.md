@@ -2,5 +2,5 @@
 	Qtile
 </h1>
 
-<img src="https://raw.githubusercontent.com/Jorgedeveloopzz/dotfiles/master/.screenshots/qtile.png" />
+<img src="https://codeberg.org/jorgeloopzz/dotfiles/raw/branch/master/.screenshots/qtile.png" />
 

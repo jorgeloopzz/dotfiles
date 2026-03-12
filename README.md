@@ -10,17 +10,16 @@
 </h1>
 
 <div align="center">
-  <img src="https://img.shields.io/github/stars/jorgeloopzz/dotfiles?style=for-the-badge&logo=starship&labelColor=%23232634&color=%23a6d189"> 
   <img src="https://img.shields.io/badge/Open_Source-maker?style=for-the-badge&logo=opensourceinitiative&logoColor=%23f2d5cf&labelColor=%23232634&color=%23ca9ee6"> 
   <img src="https://img.shields.io/badge/Linux-maker?style=for-the-badge&logo=linux&logoColor=%23c6d0f5&labelColor=%23232634&color=%23e5c890"> 
 </div>
 
 &nbsp;
 
-| [<img src="https://raw.githubusercontent.com/jorgeloopzz/dotfiles/master/.screenshots/i3-ex.png" />](https://github.com/jorgeloopzz/dotfiles/tree/master/.config/i3) | [<img src="https://raw.githubusercontent.com/jorgeloopzz/dotfiles/master/.screenshots/openbox-ex.png" />](https://github.com/jorgeloopzz/dotfiles/tree/master/.config/openbox) |
+| [<img src="https://codeberg.org/jorgeloopzz/dotfiles/raw/branch/master/.screenshots/i3-ex.png" />](https://codeberg.org/jorgeloopzz/dotfiles/src/branch/master/.config/i3) | [<img src="https://codeberg.org/jorgeloopzz/dotfiles/raw/branch/master/.screenshots/openbox-ex.png" />](https://codeberg.org/jorgeloopzz/dotfiles/src/branch/master/.config/openbox) |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [<img src="https://raw.githubusercontent.com/jorgeloopzz/dotfiles/master/.screenshots/sway-ex.png" />](https://github.com/jorgeloopzz/dotfiles/tree/master/.config/sway) | [<img src="https://raw.githubusercontent.com/jorgeloopzz/dotfiles/master/.screenshots/bspwm-ex.png" />](https://github.com/jorgeloopzz/dotfiles/tree/master/.config/bspwm) |
-| [<img src="https://raw.githubusercontent.com/jorgeloopzz/dotfiles/master/.screenshots/qtile-ex.png" />](https://github.com/jorgeloopzz/dotfiles/tree/master/.config/qtile) | [<img src="https://raw.githubusercontent.com/jorgeloopzz/dotfiles/master/.screenshots/dwm-ex.png" />](https://github.com/jorgeloopzz/dwm) |
+| [<img src="https://codeberg.org/jorgeloopzz/dotfiles/raw/branch/master/.screenshots/sway-ex.png" />](https://codeberg.org/jorgeloopzz/dotfiles/src/branch/master/.config/sway) | [<img src="https://codeberg.org/jorgeloopzz/dotfiles/raw/branch/master/.screenshots/bspwm-ex.png" />](https://codeberg.org/jorgeloopzz/dotfiles/src/branch/master/.config/bspwm) |
+| [<img src="https://codeberg.org/jorgeloopzz/dotfiles/raw/branch/master/.screenshots/qtile-ex.png" />](https://codeberg.org/jorgeloopzz/dotfiles/src/branch/master/.config/qtile) | [<img src="https://codeberg.org/jorgeloopzz/dotfiles/raw/branch/master/.screenshots/dwm-ex.png" />](https://codeberg.org/jorgeloopzz/dwm) |
 
 &nbsp;
 
@@ -29,7 +28,7 @@
 ### Software
 | Program                                          | Name                                                                                                                                                                                                                                                                 |
 | ------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Distribution                                      | [Arco Linux](https://github.com/jorgeloopzz/dotfiles/tree/master), [macOS Tahoe](https://github.com/jorgeloopzz/dotfiles/tree/mac)                                                                                                                                                                                                                                 |
+| Distribution                                      | [Arco Linux](https://codeberg.org/jorgeloopzz/dotfiles/src/branch/master), [macOS Tahoe](https://codeberg.org/jorgeloopzz/dotfiles/src/branch/mac)                                                                                                                                                                                                                                 |
 | WM                                                | [i3](https://i3wm.org/), [Openbox](https://wiki.archlinux.org/title/Openbox), [bspwm](https://wiki.archlinux.org/title/Bspwm), [qtile](https://wiki.archlinux.org/title/Qtile), [dwm](https://dwm.suckless.org/), [Sway](https://wiki.archlinux.org/title/Sway) |
 | Status bar                                        | [i3status](https://i3wm.org/docs/i3status.html), [Cairo-dock](https://wiki.archlinux.org/title/Cairo-Dock), [Polybar](https://github.com/polybar/polybar)                                                                                                            |
 | Login Manager                                     | [SDDM](https://wiki.archlinux.org/title/SDDM)                                                                                                                                                                                                                        |
@@ -75,6 +74,7 @@
 &nbsp;
 
 > [!NOTE]
-> For more information check the [wiki](https://github.com/jorgeloopzz/dotfiles/wiki)
+> For more information check the [wiki](https://codeberg.org/jorgeloopzz/dotfiles/wiki)
 
-<p align="center"><img src="https://img.shields.io/github/license/jorgeloopzz/dotfiles?style=flat-square&logo=github&label=License&labelColor=%23181717&color=e78284"/></p>
+<p align="center"><img src="https://img.shields.io/badge/LICENSE-MIT-fb542b?style=flat-square&logo=github
+"/></p>

@@ -8,7 +8,7 @@
 - [Plugins](#🧩-plugins)
   - [Installation](#installation)
 
-<img src="https://raw.githubusercontent.com/jorgeloopzz/dotfiles/master/.screenshots/ranger.png" />
+<img src="https://codeberg.org/jorgeloopzz/dotfiles/raw/branch/master/.screenshots/ranger.png" />
 
 ## ❓ What is Ranger?
 
@@ -56,7 +56,7 @@ With program installed, modify this line in `rc.conf` file.
 set preview_images_method ueberzug
 ```
 
-Now in `scope.sh` file, the configuration should look like [this](https://github.com/jorgeloopzz/dotfiles/blob/master/.config/ranger/scope.sh#L141C9-L150C15).
+Now in `scope.sh` file, the configuration should look like [this](https://codeberg.org/jorgeloopzz/dotfiles/src/branch/master/.config/ranger/scope.sh#L141-L150).
 
 ### w3mimagedisplay
 
@@ -80,7 +80,7 @@ And with that, follow same step like above:
 set preview_images_method w3m
 ```
 
-> To preview videos, you need [ffmpegthumbnailer](https://github.com/dirkvdb/ffmpegthumbnailer), no matter what you chose before. In this case, you should have [this](https://github.com/jorgeloopzz/dotfiles/blob/master/.config/ranger/scope.sh#L156C9-L160C21) configuration.
+> To preview videos, you need [ffmpegthumbnailer](https://github.com/dirkvdb/ffmpegthumbnailer), no matter what you chose before. In this case, you should have [this](https://codeberg.org/jorgeloopzz/dotfiles/src/branch/master/.config/ranger/scope.sh#L156-L160) configuration.
 >
 > All this preview images are stored in `~/.cache/ranger/`.
 
