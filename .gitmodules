@@ -1,0 +1,3 @@
+[submodule ".config/dwm"]
+	path = .config/dwm
+	url = https://codeberg.org/jorgeloopzz/dwm
