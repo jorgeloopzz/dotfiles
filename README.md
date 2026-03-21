@@ -110,7 +110,7 @@ You're done, from now on you can now type `dotfiles` commands to add and update 
 
 &nbsp;
 
-> [!NOTE]
+> [!TIP]
 > For more information check the [wiki](https://codeberg.org/jorgeloopzz/dotfiles/wiki)
 
 <p align="center"><img src="https://img.shields.io/badge/LICENSE-MIT-fb542b?style=flat-square&logo=github
