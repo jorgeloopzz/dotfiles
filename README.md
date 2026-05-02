@@ -27,7 +27,7 @@
 
 | Program           | Name                                                                                                                                      |
 | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| OS                 | [Arco Linux](https://codeberg.org/jorgeloopzz/dotfiles/src/branch/master), [macOS Tahoe](https://codeberg.org/jorgeloopzz/dotfiles/src/branch/mac)       |
+| OS                 | [Debian Trixie](https://codeberg.org/jorgeloopzz/dotfiles/src/branch/master), [macOS Tahoe](https://codeberg.org/jorgeloopzz/dotfiles/src/branch/mac)       |
 | WM                 | [Amethyst](https://github.com/ianyh/Amethyst)                                                                                             |
 | Terminal emulator  | [iTerm2](https://iterm2.com/)                                                                                   |
 | Shell              | [Fish](https://fishshell.com/)                                                                                                            |
