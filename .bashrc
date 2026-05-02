@@ -17,14 +17,6 @@ export VISUAL='nvim'
 
 PS1='[\u@\h \W]\$ '
 
-if [ -d "$HOME/.bin" ] ;
-  then PATH="$HOME/.bin:$PATH"
-fi
-
-if [ -d "$HOME/.local/bin" ] ;
-  then PATH="$HOME/.local/bin:$PATH"
-fi
-
 ## Aliases ##
 alias l="eza -la --icons"
 alias cl="clear"
@@ -39,8 +31,6 @@ alias dc="dotfiles commit -m"
 alias dp="dotfiles push origin master"
 
 source ~/.external-aliases.sh
-
-export PATH="$PATH:$HOME/.spicetify"
 
 # Setting the starship prompt
 eval "$(starship init bash)"
