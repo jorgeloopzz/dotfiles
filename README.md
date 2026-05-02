@@ -63,12 +63,12 @@
 
 | Component    	| Name                  	                   |
 |--------------	|-----------------------------------------  |
-| Laptop       	| Acer Aspire A315-56   	                   |
-| CPU          	| Intel i5-1035G1       	                   |
-| GPU          	| Intel Iris Plus Graphics G1 (Integrated) 	|
+| Laptop       	| HP Pavilion x360   	                   |
+| CPU          	| 12th Gen Intel i5-1235U (12 cores)    |
+| GPU          	| Intel Iris Xe (Integrated) 	|
 | Architecture 	| x86_64                                    |
-| Disk space   	| 256 GB                	                   |
-| Memory       	| 12 GB                  	                  |
+| Disk space   	| 512 GB                	                   |
+| Memory       	| 8 GB                  	                  |
 
 &nbsp;
 
