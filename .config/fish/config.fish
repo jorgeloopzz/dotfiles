@@ -32,6 +32,12 @@ if status is-interactive
 	# LOAD PERSONAL ALIASES
 	source ~/.external-aliases.sh
 
+	##   PATH   ##
+	# Set PATH env variable in external file
+	# to avoid making a commit every
+	# time I modify it
+	source ~/.path.sh
+
 	## INIT SCRIPT ##
 	colorscript random
 

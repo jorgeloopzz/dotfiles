@@ -32,6 +32,14 @@ alias dp="dotfiles push origin master"
 
 source ~/.external-aliases.sh
 
+#----------#
+#   PATH   #
+#----------#
+# Set PATH env variable in external file
+# to avoid making a commit every
+# time I modify it
+source ~/.path.sh
+
 # Setting the starship prompt
 eval "$(starship init bash)"
 
