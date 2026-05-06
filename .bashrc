@@ -12,13 +12,21 @@ case $- in
       *) return;;
 esac
 
+#-------------------#
+#   ENV VARIABLES   #
+#-------------------#
 # Make Neovim the default editor
 export EDITOR='nvim'
 export VISUAL='nvim'
 
-PS1='[\u@\h \W]\$ '
+# Set PATH env variable in external file
+# to avoid making a commit every
+# time I modify it
+source ~/.path.sh
 
-## Aliases ##
+#-------------#
+#   ALIASES   #
+#-------------#
 alias l="eza -la --icons"
 alias cl="clear"
 alias fonts="fc-list : family | grep Nerd | sort | awk '{print $1 $2 $3}' | uniq"
@@ -31,15 +39,13 @@ alias da="dotfiles add"
 alias dc="dotfiles commit -m"
 alias dp="dotfiles push origin master"
 
+# Extra personal aliases
 source ~/.external-aliases.sh
 
-#----------#
-#   PATH   #
-#----------#
-# Set PATH env variable in external file
-# to avoid making a commit every
-# time I modify it
-source ~/.path.sh
+#------------------------#
+#   BASH CONFIGURATION   #
+#------------------------#
+PS1='[\u@\h \W]\$ '
 
 # this, if it's already enabled in /etc/bash.bashrc and /etc/profile
 # sources /etc/bash.bashrc).
@@ -115,6 +121,8 @@ xterm*|rxvt*)
     ;;
 esac
 
-# Setting the starship prompt
+#---------------------#
+#   STARSHIP PROMPT   #
+#---------------------#
 eval "$(starship init bash)"
 

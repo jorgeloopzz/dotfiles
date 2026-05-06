@@ -6,10 +6,13 @@
 #
 # https://github.com/jorgeloopzz
 
+#--------------------------#
+#  STANDARD CONFIGURATION  #
+#--------------------------#
+
 # Inserts a blank line between shell prompts
 add_newline = true
 
-# Standard configuration
 [character]
 success_symbol = "[➜](bold green)" 
 error_symbol = "[✗](bold red)"
@@ -17,7 +20,10 @@ vimcmd_symbol = '[](bold green)'
 vimcmd_replace_one_symbol = '[󰑓](bold yellow)'
 vimcmd_visual_symbol = '[](bold yellow)'
 
-# Shell configuration
+#---------------------------#
+#  LANGUAGES CONFIGURATION  #
+#---------------------------#
+
 [shell]
 bash_indicator = ""
 fish_indicator = "󰈺"
@@ -27,7 +33,6 @@ unknown_indicator = "mystery shell"
 style = "cyan bold"
 disabled = false
 
-# Programming languages configuration
 [python]
 symbol = " "
 
