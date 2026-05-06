@@ -54,3 +54,15 @@ detect_extensions = ['java', 'class', 'gradle', 'jar', 'cljs', 'cljc']
 [c]
 symbol = " "
 detect_extensions = ['c', 'h']
+
+[custom.bash]
+symbol = "󱆃"
+format = "[$symbol scripting ](bold green)"
+detect_extensions = ['sh']
+
+[custom.latex]
+command = "latexmk --version | awk '{print $8}'"
+symbol = ""
+format = "[$symbol version $output ](bold green)"
+detect_extensions = ['tex']
+
