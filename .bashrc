@@ -38,12 +38,7 @@ alias da="dotfiles add"
 alias dc="dotfiles commit -m"
 alias dp="dotfiles push origin master"
 
-# Alias to connect university remote servers
-alias istar-up='ssh -fNT istar'
-alias istar-status='ssh -TO check istar'
-alias istar-down='ssh -TO exit istar'
-alias istar-open='lsof -i | grep ssh | grep LISTEN'
-alias istar-esta='lsof -i | grep ssh | grep ESTABLISHED'
+source ~/.external-aliases.sh
 
 export PATH="$PATH:$HOME/.spicetify"
 

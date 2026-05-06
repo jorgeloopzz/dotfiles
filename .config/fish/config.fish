@@ -29,6 +29,9 @@ if status is-interactive
 	alias dc="dotfiles commit -m"
 	alias dp="dotfiles push origin master"
 
+	# LOAD PERSONAL ALIASES
+	source ~/.external-aliases.sh
+
 	## INIT SCRIPT ##
 	colorscript random
 
