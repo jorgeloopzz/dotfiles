@@ -28,8 +28,7 @@ vimcmd_visual_symbol = '[](bold yellow)'
 bash_indicator = ""
 fish_indicator = "󰈺"
 zsh_indicator = ""
-powershell_indicator = "󰨊"
-unknown_indicator = "mystery shell"
+unknown_indicator = ""
 style = "cyan bold"
 disabled = false
 
