@@ -4,7 +4,7 @@
 "  / /|  / /___/ /_/ /| |/ // // /  / /  
 " /_/ |_/_____/\____/ |___/___/_/  /_/   
 "
-" https://github.com/jorgeloopzz
+" https://codeberg.org/jorgeloopzz/dotfiles
 
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 " => General Settings

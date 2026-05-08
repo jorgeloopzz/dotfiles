@@ -4,7 +4,7 @@
 #  / /_____/ / __  /  
 # /____/____/_/ /_/   
 #
-# https://github.com/jorgeloopzz
+# https://codeberg.org/jorgeloopzz/dotfiles
 
 # Path to your oh-my-zsh installation.
 export ZSH="$HOME/.oh-my-zsh"

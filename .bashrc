@@ -4,7 +4,7 @@
 #  / /_/ / ___ |___/ / __  /  
 # /_____/_/  |_/____/_/ /_/   
 #
-# https://github.com/jorgeloopzz
+# https://codeberg.org/jorgeloopzz/dotfiles
 
 # If not running interactively, don't do anything
 case $- in

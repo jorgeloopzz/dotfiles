@@ -4,7 +4,7 @@
 # / /_/ / / / _/ // /___/ /___   
 # \___\_\/_/ /___/_____/_____/   
 #
-# https://github.com/jorgeloopzz/dotfiles
+# https://codeberg.org/jorgeloopzz/dotfiles
 
 import os
 import subprocess

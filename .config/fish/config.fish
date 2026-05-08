@@ -4,7 +4,7 @@
 #  / __/ _/ / ___/ / __  /  
 # /_/   /___//____/_/ /_/   
 #
-# https://github.com/jorgeloopzz
+# https://codeberg.org/jorgeloopzz/dotfiles
 
 if status is-interactive
 
