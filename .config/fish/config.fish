@@ -20,7 +20,7 @@ if status is-interactive
 	alias cl="clear"
 	alias fonts="fc-list : family | grep Nerd | sort | awk '{print $1 $2 $3}' | uniq"
 	alias remove="sudo shred -zu"
-	alias update="sudo pacman -Syu ; sudo pacman -Sc"
+	alias update="sudo apt update ; sudo apt upgrade -y ; sudo apt autoremove -y ; sudo apt clean -y ; sudo apt autoclean -y ; cargo-install-update install-update --all"
 	alias fishcfg="nvim $HOME/.config/fish/config.fish && source $HOME/.config/fish/config.fish"
 
 	# DOTFILES ALIASES
