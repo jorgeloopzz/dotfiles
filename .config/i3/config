@@ -127,6 +127,7 @@ set $ws4 "4:<span color='#8caaee'>󰈙 </span>"
 set $ws5 "5:<span color='#ef9f76'> </span>"
 set $ws6 "6:<span color='#81c8be'> </span>"
 set $ws7 "7:<span color='#ca9ee6'>󱓞 </span>"
+set $ws8 "8:<span color='#eebebe'>󰇮 </span>"
 
 # switch to workspace
 bindsym $mod+1 workspace $ws1 
@@ -136,6 +137,7 @@ bindsym $mod+4 workspace $ws4
 bindsym $mod+5 workspace $ws5
 bindsym $mod+6 workspace $ws6
 bindsym $mod+7 workspace $ws7
+bindsym $mod+8 workspace $ws8
 
 # move focused container to workspace
 bindsym $mod+Shift+1 move container to workspace $ws1
@@ -145,6 +147,7 @@ bindsym $mod+Shift+4 move container to workspace $ws4
 bindsym $mod+Shift+5 move container to workspace $ws5
 bindsym $mod+Shift+6 move container to workspace $ws6
 bindsym $mod+Shift+7 move container to workspace $ws7
+bindsym $mod+Shift+8 move container to workspace $ws8
 
 # Open applications in certain workspaces
 assign [class="^firefox$"] → $ws1
@@ -154,6 +157,7 @@ assign [instance="^libreoffice$"] → $ws4
 assign [class="^vlc$"] → $ws5
 assign [class="^TelegramDesktop$"] → $ws6
 assign [class="^Spotify$"] → $ws7
+assign [class="^thunderbird-default$"] → $ws8
 
 # Focus window opened automatically
 for_window [class="."] focus
@@ -179,6 +183,7 @@ workspace $ws6 output eDP-1
 workspace $ws2 output HDMI-1
 workspace $ws3 output HDMI-1
 workspace $ws5 output HDMI-1
+workspace $ws8 output HDMI-1
 
 # reload the configuration file
 bindsym $mod+Shift+c reload
