@@ -16,4 +16,13 @@ configuration {
 	display-drun: " 󰀻 Apps ";
 }
 
-@theme "catppuccin-frappe"
+/*
+  Themes are placed under '/usr/share/rofi/themes'
+  or '~/.local/share/rofi/themes' for rootless
+  management
+
+  Two good sources to obtain them are:
+   - https://github.com/adi1090x/rofi
+   - https://github.com/newmanls/rofi-themes-collection
+*/
+@theme "spotlight-dark"
