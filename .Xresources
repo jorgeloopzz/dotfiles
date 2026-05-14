@@ -14,8 +14,9 @@ Sxiv.font: DaddyTimeMono Nerd Font-12
 ! Scale external monitors
 Xft.dpi: 96
 
-! Cursor size
-Xcursor.size: 12
+! Cursor
+Xcursor.theme: Bibata-Modern-Ice
+Xcursor.size: 24
 
 ! URXVT CONFIGURATION
 ! Disable scrollbar
