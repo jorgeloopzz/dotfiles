@@ -233,7 +233,7 @@ exec --no-startup-id dunst -conf /home/jorge/.config/dunst/catppuccinrc &
 # Systrays
 exec --no-startup-id nm-applet &
 # exec --no-startup-id volumeicon &
-exec --no-startup-id cbatticon -i standard BAT1 &
+exec --no-startup-id cbatticon -i standard BAT0 &
 
 # Conky
 exec --no-startup-id conky --config ~/.config/conky/mocha.conf &
