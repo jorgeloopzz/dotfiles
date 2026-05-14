@@ -233,7 +233,7 @@ exec --no-startup-id dunst -conf /home/jorge/.config/dunst/catppuccinrc &
 # Systrays
 exec --no-startup-id nm-applet &
 # exec --no-startup-id volumeicon &
-exec --no-startup-id cbatticon -i standard BAT0 &
+# exec --no-startup-id cbatticon -i standard BAT0 &
 
 # Start any status bar
 # exec_always --no-startup-id yabar &

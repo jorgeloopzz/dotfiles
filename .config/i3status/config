@@ -27,6 +27,7 @@ order += "cpu_usage"
 order += "memory"
 order += "tztime local"
 order += "volume master"
+order += "battery 0"
 
 wireless _first_ {
         format_up = "󰤨 %essid "
@@ -59,6 +60,18 @@ tztime local {
 
 volume master {
 	format = " 󰎈 %volume"
-	format_muted = " 󰎊"
+	format_muted = " 󰎊 "
 	device = "pulse"
 }
+
+battery 0 {
+    format = "%status %percentage"
+    status_chr = " 󰂄"
+    status_bat = " 󱧥"
+    status_full = " ☻"
+    status_unk = "? UNK"
+    low_threshold = 10
+    threshold_type = percentage
+    integer_battery_capacity = true
+}
+
