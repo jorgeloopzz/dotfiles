@@ -42,22 +42,6 @@ style = "Italic"
 family = "JetBrainsMono Nerd Font"
 style = "Regular"
 
-[[keyboard.bindings]]
-action = "Paste"
-key = "V"
-mods = "Control"
-
-[[keyboard.bindings]]
-action = "Copy"
-key = "C"
-mods = "Control"
-
-[[keyboard.bindings]]
-chars = "\u0003"
-key = "X"
-mods = "Control"
-
-
 [window]
 opacity = 0.9
 
