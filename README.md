@@ -43,6 +43,7 @@
 | Video/Audio player                                | [VLC](https://wiki.archlinux.org/title/VLC_media_player)                                                                                                                                                                                                             |
 | Background setter                                 | [Nitrogen](https://wiki.archlinux.org/title/Nitrogen)                                                                                                                                                                                                                |
 | Torrent client                                    | [qBittorrent](https://www.qbittorrent.org/)                                                                                                                                                                                                                          |
+| Virtualization                                    | [Virt Manager](https://virt-manager.org/)        |
 | Launcher                                          | [Rofi](https://wiki.archlinux.org/title/Rofi)                                                                                                                                                                                                                        |
 | Screenshots                                       | [Flameshot](https://flameshot.org/)                                                                                                                                                                                                                                  |
 | GTK Themes                                        | [Arc-Dark](https://www.gnome-look.org/p/1181106/)                                                                                                                                                    |
@@ -57,7 +58,6 @@
 | Monitor resolution                                | [Xrandr](https://wiki.archlinux.org/title/Xrandr)                                                                                                                                                                                                                    |
 | Compositor                                        | [Picom](https://wiki.archlinux.org/title/Picom)                                                                                                                                                                                                                      |
 | Systray                                           | [nm-applet](https://wiki.archlinux.org/title/NetworkManager#nm-applet), [cbatticon](https://github.com/valr/cbatticon), [Volumeicon](https://github.com/Maato/volumeicon)                                                                                            |
-| Storage devices                                   | [Udisks](https://wiki.archlinux.org/title/Udisks)         |
 
 
 ### Hardware
