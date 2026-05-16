@@ -31,7 +31,7 @@ alias l="eza -la --icons"
 alias cl="clear"
 alias fonts="fc-list : family | grep Nerd | sort | awk '{print $1 $2 $3}' | uniq"
 alias remove="sudo shred -zvu"
-alias update="sudo apt update ; sudo apt upgrade -y ; sudo apt autoremove -y ; sudo apt clean -y ; sudo apt autoclean -y ; cargo-install-update install-update --all ; flatpak update -y"
+alias update="sudo apt update ; sudo apt upgrade -y ; sudo apt autoremove -y ; sudo apt clean -y ; sudo apt autoclean -y ; cargo-install-update install-update --all ; rustup update ; flatpak update -y"
 
 # Dotfiles aliases
 alias dotfiles="/usr/bin/env git --git-dir=$HOME/dotfiles/ --work-tree=$HOME"
