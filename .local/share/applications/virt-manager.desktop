@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=Virt Manager
+Exec=/opt/virt-manager-213b015/virt-manager
+Icon=virt-manager
+Type=Application
+Terminal=false

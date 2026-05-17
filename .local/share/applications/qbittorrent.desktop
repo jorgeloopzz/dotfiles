@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=qBittorrent
+Exec=/home/jorge/.local/appimages/qbittorrent.AppImage
+Icon=qbittorrent
+Type=Application
+Terminal=false
