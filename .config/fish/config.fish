@@ -36,7 +36,7 @@ if status is-interactive
 	# Set PATH env variable in external file
 	# to avoid making a commit every
 	# time I modify it
-	source ~/.path.sh
+	source ~/.path_fish.sh
 
 	## INIT SCRIPT ##
 	colorscript random
