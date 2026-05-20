@@ -53,6 +53,8 @@ alias da="dotfiles add"
 alias dc="dotfiles commit -m"
 alias dp="dotfiles push origin master"
 
+# Program to draw colourful figures on terminal
+# https://gitlab.com/dwt1/shell-color-scripts
 colorscript random
 
 [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh

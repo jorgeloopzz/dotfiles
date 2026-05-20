@@ -127,3 +127,11 @@ esac
 #---------------------#
 eval "$(starship init bash)"
 
+#-----------------------#
+#   INIT COLOR SCRIPT   #
+#-----------------------#
+
+# Program to draw colourful figures on terminal
+# https://gitlab.com/dwt1/shell-color-scripts
+colorscript random
+

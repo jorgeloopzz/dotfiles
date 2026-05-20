@@ -39,6 +39,8 @@ if status is-interactive
 	source ~/.path_fish.sh
 
 	## INIT SCRIPT ##
+	# Program to draw colourful figures on terminal
+    # https://gitlab.com/dwt1/shell-color-scripts
 	colorscript random
 
 	## SETTING THE STARSHIP PROMPT ##
