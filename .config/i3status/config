@@ -49,7 +49,7 @@ cpu_usage {
 }
 
 memory {
-        format = "  %used "
+        format = "   %used "
         threshold_degraded = "1G"
         format_degraded = "MEMORY < %available"
 }
