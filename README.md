@@ -10,8 +10,8 @@
 </h1>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Open_Source-maker?style=for-the-badge&logo=opensourceinitiative&logoColor=%23f2d5cf&labelColor=%23232634&color=%23ca9ee6"> 
-  <img src="https://img.shields.io/badge/Linux-maker?style=for-the-badge&logo=linux&logoColor=%23c6d0f5&labelColor=%23232634&color=%23e5c890"> 
+  <img src="https://img.shields.io/badge/Open_Source-5277C3?style=for-the-badge&logo=opensourceinitiative&logoColor=white"> 
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"> 
 </div>
 
 &nbsp;
@@ -114,5 +114,4 @@ You're done, from now on you can now type `dotfiles` commands to add and update 
 > [!TIP]
 > For more information check the [wiki](https://codeberg.org/jorgeloopzz/dotfiles/wiki)
 
-<p align="center"><img src="https://img.shields.io/badge/LICENSE-MIT-fb542b?style=flat-square&logo=github
-"/></p>
+<p align="center"><img src="https://img.shields.io/badge/LICENSE-MIT-green?style=for-the-badge&logo"/></p>
