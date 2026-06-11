@@ -35,7 +35,7 @@ alias update="sudo apt update ; sudo apt upgrade -y ; sudo apt autoremove -y ; s
 alias bashcfg="nvim $HOME/.bashrc ; source $HOME/.bashrc"
 
 # Dotfiles aliases
-alias dotfiles="/usr/bin/env git --git-dir=$HOME/dotfiles/ --work-tree=$HOME"
+alias dotfiles="/usr/bin/env git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME"
 alias da="dotfiles add"
 alias dc="dotfiles commit -m"
 alias dp="dotfiles push origin master"

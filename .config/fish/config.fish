@@ -24,7 +24,7 @@ if status is-interactive
 	alias fishcfg="nvim $HOME/.config/fish/config.fish && source $HOME/.config/fish/config.fish"
 
 	# DOTFILES ALIASES
-	alias dotfiles="/usr/bin/env git --git-dir=$HOME/dotfiles/ --work-tree=$HOME"
+	alias dotfiles="/usr/bin/env git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME"
 	alias da="dotfiles add"
 	alias dc="dotfiles commit -m"
 	alias dp="dotfiles push origin master"
