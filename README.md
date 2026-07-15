@@ -75,21 +75,21 @@
 
 # :open_file_folder: Installation
 
-1. Clone the repo as _bare_ repository:
+1. Clone the repo as a _bare_ repository:
 
 ```bash
 git clone --bare https://codeberg.org/jorgeloopzz/dotfiles.git $HOME/dotfiles
 ```
 
-2. Create this alias to manage dotfiles in the current shell scope:
+2. Create next alias to manage dotfiles in the current shell scope:
 
 ```bash
 alias dotfiles="/usr/bin/env git --git-dir=$HOME/dotfiles/ --work-tree=$HOME"
 ```
 
-After this you can actually install dotfiles with `dotfiles pull`.
+Now you are able to proceed with the installation by running `dotfiles pull`.
 
-3. At this point, it's likely you stumble upon the next error when trying to switch between branches
+3. At this point, it's likely you stumble upon the next error when trying to switch branches:
 
 ```text
 error: The following untracked working tree files would be overwritten by checkout:
@@ -99,7 +99,7 @@ Please move or remove them before you can switch branches.
 Aborting
 ```
 
-This is because your `$HOME` folder might already have some stock configuration files which would be overwritten by Git. Simply remove them, or make a backup of those files if you care. After that, switch branch and everything should be already cloned.
+This is because your `$HOME` folder might already have some stock configuration files which would be overwritten by Git. Simply remove them, or make a backup of those files if you care. After that, switch branch and everything should be already fixed.
 
 4. One last useful configuration would be to ignore all those untracked files in the `$HOME` folder:
 
