@@ -55,6 +55,9 @@ detect_extensions = ['java', 'class', 'gradle', 'jar', 'cljs', 'cljc']
 symbol = " "
 detect_extensions = ['c', 'h']
 
+[typst]
+symbol = " "
+
 [custom.bash]
 symbol = "󱆃"
 format = "[$symbol scripting ](bold green)"
