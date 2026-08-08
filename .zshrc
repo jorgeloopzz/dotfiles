@@ -42,7 +42,7 @@ zsh-autosuggestions)
 source $ZSH/oh-my-zsh.sh
 
 ## ALIASES ##
-alias l="exa -la --icons"
+alias l="eza -la --icons always"
 alias cl="clear"
 alias cp="cp -i"
 alias mv="mv -i"
