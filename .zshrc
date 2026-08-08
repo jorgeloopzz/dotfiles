@@ -44,6 +44,8 @@ source $ZSH/oh-my-zsh.sh
 ## ALIASES ##
 alias l="exa -la --icons"
 alias cl="clear"
+alias cp="cp -i"
+alias mv="mv -i"
 alias fonts="fc-list : family | grep Nerd | sort | awk '{print $1 $2 $3}' | uniq"
 alias remove="sudo shred -zvu"
 alias zshcfg="nvim $HOME/.zshrc ; source $HOME/.zshrc"
