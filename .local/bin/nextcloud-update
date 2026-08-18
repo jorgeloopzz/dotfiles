@@ -1,0 +1,15 @@
+#!/bin/bash
+# This script automates the process to install the Nextcloud client appimage
+# Adapt variable values to your needs
+
+APPIMAGES_DIR="/opt/appimages"
+NEXTCLOUD_LAST_VERSION=`git ls-remote --tags --sort="v:refname" https://github.com/nextcloud-releases/desktop.git | tail -n1 | sed 's/.*\///; s/\^{}//; s/v//'`
+NEXTCLOUD_APPIMAGE="$APPIMAGES_DIR/Nextcloud-${NEXTCLOUD_LAST_VERSION}-x86_64.AppImage"
+
+test -e $NEXTCLOUD_APPIMAGE && echo -e "Nextcloud is in its newest version\nCancelling upgrade" && exit
+! test -d $APPIMAGES_DIR && mkdir -p $APPIMAGES_DIR
+echo "Upgrading Nextcloud"
+curl -LO --output-dir $APPIMAGES_DIR https://github.com/nextcloud-releases/desktop/releases/download/v${NEXTCLOUD_LAST_VERSION}/Nextcloud-${NEXTCLOUD_LAST_VERSION}-x86_64.AppImage
+chmod 764 $NEXTCLOUD_APPIMAGE
+$NEXTCLOUD_APPIMAGE &
+
