@@ -12,5 +12,5 @@ rm $APPIMAGES_DIR/Nextcloud*
 echo "Upgrading Nextcloud"
 curl -LO --output-dir $APPIMAGES_DIR https://github.com/nextcloud-releases/desktop/releases/download/v${NEXTCLOUD_LAST_VERSION}/Nextcloud-${NEXTCLOUD_LAST_VERSION}-x86_64.AppImage
 chmod 764 $NEXTCLOUD_APPIMAGE
-$NEXTCLOUD_APPIMAGE &
+exec $NEXTCLOUD_APPIMAGE &
 
