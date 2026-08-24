@@ -8,6 +8,7 @@ NEXTCLOUD_APPIMAGE="$APPIMAGES_DIR/Nextcloud-${NEXTCLOUD_LAST_VERSION}-x86_64.Ap
 
 test -e $NEXTCLOUD_APPIMAGE && echo -e "Nextcloud is in its newest version\nCancelling upgrade" && exit
 ! test -d $APPIMAGES_DIR && mkdir -p $APPIMAGES_DIR
+rm $APPIMAGES_DIR/Nextcloud*
 echo "Upgrading Nextcloud"
 curl -LO --output-dir $APPIMAGES_DIR https://github.com/nextcloud-releases/desktop/releases/download/v${NEXTCLOUD_LAST_VERSION}/Nextcloud-${NEXTCLOUD_LAST_VERSION}-x86_64.AppImage
 chmod 764 $NEXTCLOUD_APPIMAGE
