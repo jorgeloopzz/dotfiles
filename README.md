@@ -91,7 +91,7 @@ alias dotfiles="/usr/bin/env git --git-dir=$HOME/dotfiles/ --work-tree=$HOME"
 
 Now you are able to proceed with the installation by running `dotfiles pull`.
 
-3. At this point, it's likely you stumble upon the next error when trying to switch branches:
+3. At this point, it is likely you stumble upon the next error when trying to switch between branches:
 
 ```text
 error: The following untracked working tree files would be overwritten by checkout:
@@ -109,7 +109,7 @@ This is because your `$HOME` folder might already have some stock configuration 
 dotfiles config --local status.showUntrackedFiles no
 ```
 
-You're done, from now on you can now type `dotfiles` commands to add and update your dotfiles.
+You are done, from now on you can now type `dotfiles` commands to add and update your dotfiles.
 
 &nbsp;
 
