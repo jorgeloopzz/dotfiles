@@ -84,13 +84,13 @@
 1. Clone the repo as a _bare_ repository:
 
 ```bash
-git clone --bare https://codeberg.org/jorgeloopzz/dotfiles.git $HOME/dotfiles
+git clone --bare https://codeberg.org/jorgeloopzz/dotfiles.git $HOME/.dotfiles
 ```
 
 2. Create next alias to manage dotfiles in the current shell scope:
 
 ```bash
-alias dotfiles="/usr/bin/env git --git-dir=$HOME/dotfiles/ --work-tree=$HOME"
+alias dotfiles="/usr/bin/env git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME"
 ```
 
 Now you are able to proceed with the installation by running `dotfiles pull`.
