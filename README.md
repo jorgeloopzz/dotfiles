@@ -115,9 +115,4 @@ dotfiles config --local status.showUntrackedFiles no
 
 You are done, from now on you can now type `dotfiles` commands to add and update your dotfiles.
 
-&nbsp;
-
-> [!TIP]
-> For more information check the [wiki](https://codeberg.org/jorgeloopzz/dotfiles/wiki)
-
 <p align="center"><img src="https://img.shields.io/badge/LICENSE-MIT-green?style=for-the-badge&logo"/></p>
