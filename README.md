@@ -21,6 +21,10 @@
 | [<img src="https://codeberg.org/jorgeloopzz/dotfiles/raw/branch/master/.screenshots/sway-ex.png" />](https://codeberg.org/jorgeloopzz/dotfiles/src/branch/master/.config/sway) | [<img src="https://codeberg.org/jorgeloopzz/dotfiles/raw/branch/master/.screenshots/bspwm-ex.png" />](https://codeberg.org/jorgeloopzz/dotfiles/src/branch/master/.config/bspwm) |
 | [<img src="https://codeberg.org/jorgeloopzz/dotfiles/raw/branch/master/.screenshots/qtile-ex.png" />](https://codeberg.org/jorgeloopzz/dotfiles/src/branch/master/.config/qtile) | [<img src="https://codeberg.org/jorgeloopzz/dotfiles/raw/branch/master/.screenshots/dwm-ex.png" />](https://codeberg.org/jorgeloopzz/dwm) |
 
+> [!NOTE]
+> Unfortunately, I've had no choice but to install Windows on my laptop due to work and academic reasons.
+> However, I'll use WSL to manage these files.
+
 &nbsp;
 
 # :computer: Machine
