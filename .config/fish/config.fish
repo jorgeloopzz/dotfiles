@@ -16,7 +16,7 @@ if status is-interactive
 	export VISUAL='nvim'
 
 	## ALIASES ##
-	alias l="eza -la --icons"
+	alias l="lsd -la --icon always --group-directories-first"
 	alias cl="clear"
 	alias cp="cp -i"
 	alias mv="mv -i"
