@@ -8,7 +8,7 @@
 - [Plugins](#🧩-plugins)
   - [Installation](#installation)
 
-<img src="https://codeberg.org/jorgeloopzz/dotfiles/raw/branch/master/.screenshots/ranger.png" />
+<img src="https://raw.githubusercontent.com/jorgeloopzz/dotfiles/refs/heads/master/.screenshots/ranger.png" />
 
 ## ❓ What is Ranger?
 
