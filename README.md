@@ -17,7 +17,7 @@
 &nbsp;
 
 <!-- DESKTOP PREVIEW -->
-<img src="https://codeberg.org/jorgeloopzz/dotfiles/raw/branch/mac/.screenshots/desktop.png" />
+<img src="https://raw.githubusercontent.com/jorgeloopzz/dotfiles/refs/heads/mac/.screenshots/desktop.png" />
 
 &nbsp;
 
