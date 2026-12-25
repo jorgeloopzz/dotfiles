@@ -2,7 +2,7 @@
   bspwm 
 </h1>
 
-<img src="https://codeberg.org/jorgeloopzz/dotfiles/raw/branch/master/.screenshots/bspwm.png" />
+<img src="https://raw.githubusercontent.com/jorgeloopzz/dotfiles/refs/heads/master/.screenshots/bspwm.png" />
 
 **_bspwm_** is a tiling window manager that represents windows as the leaves of a full binary tree.
 
